@@ -33,7 +33,7 @@
 
 ## @devops
 **Comando de deploy:** npx vercel --prod
-**URL final:** [https://project-q5uhm.vercel.app/]
+**URL final:** https://project-q5uhm-gia70u2e1-joaoplauda.vercel.app
 
 ## Reflexão
 O fluxo de múltiplos agentes me surpreendeu pela velocidade em estruturar um PRD e uma especificação de UI muito madura em minutos. A maior trava acabou sendo o terminal local tentando interpretar a sintaxe dos comandos com arroba, o que nos forçou a centralizar a orquestração do prompt manualmente. Se houvesse mais tempo, adicionaria a opção de exportar diretamente um arquivo .json físico além do recurso de cópia.
